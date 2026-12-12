@@ -18,7 +18,7 @@ reponame="homarr"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=ghcr.io/homarr-labs/homarr
-homarr_version=v1.77.2
+homarr_version=v2.16.0
 # Create a new empty container image
 container=$(buildah from scratch)
 
